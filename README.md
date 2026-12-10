@@ -1,30 +1,28 @@
-# João Luis
+# João Luis Feitosa Leite
 
-**Data & Automation · SQL · Python · Power BI**
+**Analista de Processos | IA e Automação**
 
-Transformo problemas de negócio em soluções usando dados, automação e tecnologia. Sou formado em Análise e Desenvolvimento de Sistemas pela UFC, com experiência em operações de dados, BI e desenvolvimento de software.
+Diagnóstico, automação e indicadores para operações que precisam de ordem.
 
-Meu trabalho começa investigando informações e processos: entender regras de negócio, encontrar inconsistências, estruturar dados e construir uma entrega que possa ser usada e verificada.
+📍 Fortaleza, Ceará, Brasil · [LinkedIn](https://www.linkedin.com/in/joaolfleite)
 
-### O que resolvo
+## Resultados
 
-- Qualidade de dados: validação, conciliação e investigação de divergências.
-- Analytics: consultas SQL, preparação de dados e indicadores.
-- Automação: rotinas em Python, integrações e sistemas para apoiar operações.
-- IA aplicada: recuperação de contexto, avaliação de busca e workflows pessoais.
+- **Prefeitura de Uruburetama:** levantamento de 1.000 famílias em 38 bairros, com 207 fora do Bolsa Família e 86 sem BPC.
+- **BioRegistro:** redução do ciclo de uma semana para dois dias.
 
-**Base técnica:** SQL, Python/Pandas, Power BI, PostgreSQL, modelagem de dados, ETL, APIs e Git.
+## Projetos
 
-### Projetos
+- **rag-vault**
+- **Motherboard**
+- **MGLASS**
 
-- **[rag-vault](https://github.com/joao-luisz/rag-vault)** — benchmark de recuperação em português: busca lexical, vetorial, híbrida e reranking. Versão pública com corpus sintético, testes e distinção entre resultados históricos e execuções atuais.
-- **[OpenDataSUS Analytics](https://github.com/joao-luisz/sql-covid-vacinacao-brasil)** — exercício de SQL e qualidade de dados sobre COVID-19 e vacinação. Execução padrão sintética e reproduzível; importação real opcional documentada. Não produz conclusões epidemiológicas sobre a população.
-- **[SIAS](https://github.com/joao-luisz/sias-sistema)** — projeto de software para workflows de assistência social, com interface web e banco relacional. Demonstra minha base de desenvolvimento e modelagem; não é evidência de implantação em produção.
+## Ferramentas
 
-### Trajetória
+SQL · PostgreSQL · Python
 
-Atuei com dados e operações na Bio Registro, BI na Prefeitura de Uruburetama e desenvolvimento full stack na Nobre Soluções de Software. Docência em informática e suporte técnico complementam minha experiência em diagnóstico e comunicação.
+Power BI e BPMN em desenvolvimento.
 
-Busco oportunidades em **Data Analysis, BI, Data Quality, Data Operations e Data + Automation**.
+## Formação
 
-[LinkedIn](https://www.linkedin.com/in/joaolfleite) · [GitHub](https://github.com/joao-luisz)
+Análise e Desenvolvimento de Sistemas (ADS) — UFC
