@@ -1,10 +1,10 @@
 # João Luis Feitosa Leite
 
-**Analista de Processos | IA e Automação**
+**Analista de Processos | Dados | Automação | IA Aplicada a Operações**
 
-Diagnóstico, automação e indicadores para operações que precisam de ordem.
+Processos primeiro: mapeio como a operação funciona e meço tempo, erro e custo. Com dados, uso SQL e Python para organizar bases, conferir registros e acompanhar indicadores. Depois automatizo o que vale a pena, com IA aplicada e controle humano.
 
-📍 Fortaleza, Ceará, Brasil · [LinkedIn](https://www.linkedin.com/in/joaolfleite)
+📍 Fortaleza, Ceará, Brasil · [LinkedIn](https://www.linkedin.com/in/joaolfleite) · [Portfólio](https://joao-luisz.github.io/joao-luis-site)
 
 ## Resultados
 
@@ -13,6 +13,7 @@ Diagnóstico, automação e indicadores para operações que precisam de ordem.
 
 ## Projetos
 
+- **OpsFlow AI**
 - **rag-vault**
 - **Motherboard**
 - **MGLASS**
