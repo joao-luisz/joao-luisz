@@ -13,10 +13,11 @@ Processos primeiro: mapeio como a operação funciona e meço tempo, erro e cust
 
 ## Projetos
 
-- **OpsFlow AI**
-- **rag-vault**
-- **Motherboard**
-- **MGLASS**
+- **OpsFlow AI** — processo, custo e prioridade de automação.
+- **PedidoFlow** — fluxo de pedidos, do recebimento à entrega.
+- **Analise-CadUnico** — dados, SQL e indicadores.
+- **sql-covid** — consultas SQL sobre dados públicos.
+- **rag-vault** — busca em base de conhecimento com medição.
 
 ## Ferramentas
 
