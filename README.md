@@ -13,11 +13,13 @@ Processos primeiro: mapeio como a operação funciona e meço tempo, erro e cust
 
 ## Projetos
 
-- **OpsFlow AI** — processo, custo e prioridade de automação.
-- **PedidoFlow** — fluxo de pedidos, do recebimento à entrega.
-- **Analise-CadUnico** — dados, SQL e indicadores.
-- **sql-covid** — consultas SQL sobre dados públicos.
-- **rag-vault** — busca em base de conhecimento com medição.
+- **[met-quality](https://github.com/joao-luisz/met-quality)** — qualidade de dados de estações meteorológicas: monitoramento, alertas e relatórios.
+- **[dados-publicos-ceara](https://github.com/joao-luisz/dados-publicos-ceara)** — ETL e consultas SQL sobre dados públicos do Ceará.
+- **[OpsFlow AI](https://github.com/joao-luisz/opsflow-ai)** — processo, custo e prioridade de automação.
+- **[PedidoFlow](https://github.com/joao-luisz/pedidoflow)** — fluxo de pedidos, do recebimento à entrega.
+- **[Analise-CadUnico](https://github.com/joao-luisz/Analise-CadUnico)** — dados, SQL e indicadores.
+- **[sql-covid-vacinacao-brasil](https://github.com/joao-luisz/sql-covid-vacinacao-brasil)** — consultas SQL sobre dados públicos.
+- **[rag-vault](https://github.com/joao-luisz/rag-vault)** — busca em base de conhecimento com medição.
 
 ## Ferramentas
 
