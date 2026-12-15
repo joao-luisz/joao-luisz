@@ -13,11 +13,12 @@ Uso dados para corrigir a operação: meço tempo, erro e custo antes de automat
 
 ## Skills
 
-- **Dados & BI:** SQL, Python, Power BI, DAX, modelagem de dados, pipelines de dados, qualidade de dados, estatística e experimentação (testes A/B)
+- **Dados & BI:** SQL, Python, Power BI, DAX, dashboards e indicadores, Excel avançado, modelagem de dados, pipelines de dados em Python, qualidade de dados, estatística e experimentação (testes A/B)
 - **Automação & IA:** n8n, APIs REST, LLMs, RAG, LLMOps, agentes de IA e avaliação de modelos
-- **Engenharia:** desenvolvimento full stack, Git, GitHub Actions, CI/CD, Docker e testes de software
+- **Engenharia:** desenvolvimento full stack (front-end e back-end), Git, GitHub Actions, CI/CD, Docker e testes de software
 - **Processos & governança:** levantamento e análise de requisitos, BPMN, mapeamento e melhoria de processos e LGPD
-- **Nuvem:** AWS Certified Cloud Practitioner
+- **Nuvem:** AWS Certified Cloud Practitioner (certificado)
+- **Docência:** lecionei computação em nuvem e suporte técnico para alunos do ensino médio
 
 ## Projetos
 
