@@ -21,11 +21,13 @@ Processos primeiro: mapeio como a operação funciona e meço tempo, erro e cust
 - **[sql-covid-vacinacao-brasil](https://github.com/joao-luisz/sql-covid-vacinacao-brasil)** — consultas SQL sobre dados públicos.
 - **[rag-vault](https://github.com/joao-luisz/rag-vault)** — busca em base de conhecimento com medição.
 
-## Ferramentas
+## Skills
 
-SQL · PostgreSQL · Python
-
-Power BI e BPMN em desenvolvimento.
+- **Processos e requisitos:** **levantamento e análise de requisitos**, BPMN, modelagem de processos e LGPD
+- **Dados e BI:** **qualidade de dados**, Power BI, DAX, modelagem de dados, pipelines de dados, SQL, PostgreSQL, Python e Excel
+- **Automação e integração:** n8n e APIs
+- **Desenvolvimento:** full stack, Git, Docker e testes de software
+- **Nuvem:** AWS Cloud Practitioner e ensino de nuvem
 
 ## Formação
 
